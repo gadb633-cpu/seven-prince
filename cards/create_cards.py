@@ -15,9 +15,12 @@ def create_deck(deck):
 
 def get_cards(deck):
     return deck.pop(0)
-        
+
+def discard(deck,discard_pile):
+    discard_pile.append(get_cards(deck))
+    
 def dealer(deck,deck_player,deck_computer):
-    for i in range(5):
+    for i in range(4):
         deck_player.append(get_cards(deck))
         deck_computer.append(get_cards(deck))
     return True

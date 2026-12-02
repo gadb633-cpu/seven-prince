@@ -1,6 +1,7 @@
+from game.game import play_game
 
 def main():
-    pass
+    play_game()
 
 if __name__ == "__main__":
     main()
